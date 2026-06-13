@@ -46,7 +46,6 @@
 
 - **🔐 Güvenli Kimlik Doğrulama**: JWT tabanlı authentication
 
----
 
 ## 🏗️ Proje Yapısı
 
